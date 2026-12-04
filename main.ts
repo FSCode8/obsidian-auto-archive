@@ -35,7 +35,7 @@ interface TaskBlock {
 
 // --- Main Plugin Class ---
 
-export default class AutoArchiveDonePlugin extends Plugin {
+export default class AutoArchivePlugin extends Plugin {
   settings: AutoArchiveSettings = DEFAULT_SETTINGS;
   private isArchiving = false;
 
@@ -115,7 +115,7 @@ export default class AutoArchiveDonePlugin extends Plugin {
     if (!this.isFileAllowed(file.path)) {
       if (manualTrigger) {
         new Notice(
-          `"${file.path}" is not enabled in Auto Archive Done settings.`
+          `"${file.path}" is not enabled in Auto Archive settings.`
         );
       }
       return 0;
@@ -400,9 +400,9 @@ class FileSuggest extends AbstractInputSuggest<TFile> {
 }
 
 class AutoArchiveSettingTab extends PluginSettingTab {
-  plugin: AutoArchiveDonePlugin;
+  plugin: AutoArchivePlugin;
 
-  constructor(app: App, plugin: AutoArchiveDonePlugin) {
+  constructor(app: App, plugin: AutoArchivePlugin) {
     super(app, plugin);
     this.plugin = plugin;
   }
@@ -411,7 +411,7 @@ class AutoArchiveSettingTab extends PluginSettingTab {
     const { containerEl } = this;
     containerEl.empty();
 
-    containerEl.createEl("h2", { text: "Auto Archive Done — Settings" });
+    containerEl.createEl("h2", { text: "Auto Archive — Settings" });
 
     // US8: Toggle automatic archiving
     new Setting(containerEl)

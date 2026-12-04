@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "minAppVersion": "1.0.0",
   "description": "Moves completed checkboxes under section - ### Done",
-  "author": "Ferdinand",
+  "author": "FSCode",
   "isDesktopOnly": false,
   "main": "main.js"
 }

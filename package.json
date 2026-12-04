@@ -1,15 +1,15 @@
 {
-  "name": "auto-archive-done",
+  "name": "auto-archive",
   "version": "1.0.0",
-  "description": "Moves completed checkboxes under ### Done",
+  "description": "Moves completed checkboxes under section - ### Done",
   "main": "main.js",
   "scripts": {
     "dev": "node esbuild.config.mjs",
     "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production"
   },
   "keywords": [],
-  "author": "Ferdinand",
-  "license": "ISC",
+  "author": "FSCode",
+  "license": "MIT",
   "type": "commonjs",
   "devDependencies": {
     "@types/node": "^26.6.6",
