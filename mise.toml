@@ -1,0 +1,26 @@
+[tools]
+node = "lts"
+
+[env]
+# Keep npm cache localized or in ~/.cache instead of cluttering ~/
+NPM_CONFIG_CACHE = "{{config_root}}/.LookAsideCache"
+
+[tasks.install]
+description = "Install dependencies locally"
+run = "npm install"
+
+[tasks.dev]
+description = "Watch and rebuild main.js on changes"
+run = "npm run dev"
+
+[tasks.build]
+description = "Build production main.js"
+run = "npm run build"
+
+[tasks.build-clean]
+description = "Install, build main.js, and immediately remove node_modules & cache"
+run = [
+  "npm install",
+  "npm run build",
+  "rm -rf node_modules .LookAsideCache"
+]

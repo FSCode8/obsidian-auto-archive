@@ -1,0 +1,10 @@
+{
+  "id": "auto-archive",
+  "name": "Auto Archive",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Moves completed checkboxes under section - ### Done",
+  "author": "Ferdinand",
+  "isDesktopOnly": false,
+  "main": "main.js"
+}
