@@ -1,5 +1,5 @@
 {
-  "name": "auto-archive",
+  "name": "auto-archive-tasks",
   "version": "1.0.0",
   "description": "Moves completed checkboxes under section - ### Done",
   "main": "main.js",
